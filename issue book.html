@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-[#FFF8E7] font-sans text-gray-800">
+
+  <nav class="flex justify-between items-center px-12 py-6">
+    <div class="flex items-center gap-2 font-bold text-xl">
+      <div class="bg-black text-white p-1 rounded"><i class="fas fa-layer-group"></i></div>
+      <span>Books World</span>
+    </div>
+    <div class="flex items-center gap-8 font-medium">
+      <a href="Home.html" class="hover:text-orange-500">Home</a>
+      <a href="Book Detail.html" class="hover:text-orange-500">Books</a>
+      <a href="About us.html" class="hover:text-orange-500">About</a>
+      <a href="Contact.html" class="hover:text-orange-500">Contact</a>
+      <button class="bg-[#FBB03B] text-white px-6 py-2 rounded-lg font-bold"><a style="text-decoration: none; color:black;" href="Login.html">Login</a> </button>
+    </div>
+  </nav>
+  <main class="max-w-6xl mx-auto px-12 py-10">
+  <h1 class="text-3xl font-bold">My Books</h1>
+  <p class="text-gray-500 mb-10">Track your borrowed books and due dates.</p>
+
+  <h2 class="text-xl font-bold mb-6">Issued Books</h2>
+
+  <div class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm mb-12">
+    <table class="w-full text-left border-collapse">
+      <thead>
+        <tr class="bg-gray-50 border-b border-gray-200 text-sm font-bold">
+          <th class="p-4">Book Title</th>
+          <th class="p-4">Issue Date</th>
+          <th class="p-4">Due Date</th>
+          <th class="p-4">Fine</th>
+          <th class="p-4 text-center">Status</th>
+        </tr>
+      </thead>
+      <tbody class="text-sm">
+        <tr class="border-b border-gray-100 hover:bg-gray-50">
+          <td class="p-4">The History of Science</td>
+          <td class="p-4 text-gray-400">2024-07-15</td>
+          <td class="p-4 text-gray-400">2024-08-15</td>
+          <td class="p-4 text-gray-400">$0.00</td>
+          <td class="p-4 text-center"><span class="bg-[#E9F0F2] text-gray-700 px-4 py-1 rounded-full">Issued</span></td>
+        </tr>
+        <tr class="border-b border-gray-100 hover:bg-gray-50">
+          <td class="p-4">Advanced Mathematics</td>
+          <td class="p-4 text-gray-400">2024-07-20</td>
+          <td class="p-4 text-gray-400">2024-08-20</td>
+          <td class="p-4 text-gray-400">$0.00</td>
+          <td class="p-4 text-center"><span class="bg-[#E9F0F2] text-gray-700 px-4 py-1 rounded-full">Issued</span></td>
+        </tr>
+        <tr class="border-b border-gray-100 hover:bg-gray-50">
+          <td class="p-4">Introduction to Philosophy</td>
+          <td class="p-4 text-gray-400">2024-07-25</td>
+          <td class="p-4 text-gray-400">2024-08-25</td>
+          <td class="p-4 text-gray-400">$0.00</td>
+          <td class="p-4 text-center"><span class="bg-[#E9F0F2] text-gray-700 px-4 py-1 rounded-full">Issued</span></td>
+        </tr>
+        <tr class="border-b border-gray-100 hover:bg-gray-50">
+          <td class="p-4">Literary Classics</td>
+          <td class="p-4 text-gray-400">2024-07-30</td>
+          <td class="p-4 text-gray-400">2024-08-30</td>
+          <td class="p-4 text-gray-400">$0.00</td>
+          <td class="p-4 text-center"><span class="bg-[#E9F0F2] text-gray-700 px-4 py-1 rounded-full">Issued</span></td>
+        </tr>
+
+        <tr class="border-b border-gray-100 hover:bg-gray-50">
+            <td class="p-4">Modern Physics</td>
+            <td class="p-4 text-gray-400">2024-08-01</td>
+            <td class="p-4 text-gray-400">2024-09-01</td>
+            <td class="p-4 text-gray-400">$0.00</td>
+            <td class="p-4 text-center"><span class="bg-[#E9F0F2] text-gray-700 px-4 py-1 rounded-full">Issued</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="flex justify-center">
+   <a href="Return Books.html"><button class="bg-[#FBB03B] text-white px-10 py-3 rounded-lg font-bold shadow-md">Return Book</button></a> 
+  </div>
+</main>
+<footer class="bg-[#FFF8E7] border-t border-orange-100 py-12 px-12">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+      <div>
+        <div class="flex items-center gap-2 font-bold mb-4">
+          <div class="bg-black text-white p-1 rounded"><i class="fas fa-layer-group"></i></div>
+          <span>Books World</span>
+        </div>
+        <ul class="space-y-2 text-gray-600"><li>Home</li><li>Books</li><li>About</li><li>Contact</li></ul>
+      </div>
+      <div class="pt-10"><ul class="space-y-2 text-gray-600"><li>Terms of Service</li><li>Privacy Policy</li><li>Contact Us</li></ul></div>
+      <div><h4 class="font-bold text-gray-500 mb-4">Address</h4><p class="text-gray-600">45,west street, cornrer</p><p class="text-gray-600">3erg floor, chennai-60001</p></div>
+      <div>
+        <h4 class="font-bold text-gray-500 mb-4">Email</h4><p class="text-gray-600 mb-4">paygen1234@gmail.com</p>
+        <div class="flex gap-4 text-gray-500"><i class="fab fa-facebook"></i><i class="fab fa-whatsapp"></i><i class="fab fa-instagram"></i><i class="fab fa-youtube"></i></div>
+      </div>
+    </div>
+    <p class="text-center text-gray-400 mt-12 text-sm">© 2024 Academica Library. All rights reserved.</p>
+  </footer>
+</body>
+</html>

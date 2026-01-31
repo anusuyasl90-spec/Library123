@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Book Borrowed Successfully - Books World</title>
+    <style>
+        /* Core Reset & Typography */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #fff3e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar nav a {
+    font-size: 20px;
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.login-btn {
+    font-size: 20px;
+    background: #ff9800;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* Main Content Styles */
+.content-wrapper {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.status-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.status-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+}
+
+.status-header p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+/* Book Details Card */
+.book-details-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.details-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.dates {
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-orange {
+    background-color: #F9A825;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-gray {
+    background-color: #E9ECEF;
+    color: #333;
+    font-size: 20px;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.book-image img {
+    width: 320px;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    display: block;
+}
+
+.site-footer {
+    background-color: #FFF9F0; /* Cream background */
+    padding: 60px 0 30px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #5c7596; /* Muted blue/gray text color */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1.2fr 1.5fr 1.5fr;
+    gap: 40px;
+    padding: 0 40px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    height: 24px;
+    margin-right: 10px;
+}
+
+.footer-col li {
+    margin-bottom: 12px;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #5c7596;
+    font-size: 0.95rem;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-heading {
+    color: #5c7596;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-col p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.social-heading {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons img {
+    width: 20px;
+    height: 20px;
+    opacity: 0.8;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+
+/* Legal Nav alignment to match image */
+.legal-nav {
+    margin-top: 40px;
+}
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo"><img src="logo.png"></div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Book Detail.html">Books</a>
+        <a href="About us.html">About</a>
+        <a href="Contact.html">Contact</a>
+      <a href="Login.html"><button class="login-btn">Login</button>  </a>
+    </nav>
+</header>
+
+    <main class="content-wrapper">
+        <section class="status-header">
+            <h1>Book Borrowed Successfully</h1>
+            <p>You have successfully borrowed the selected book. Please return it on or before the due date.</p>
+        </section>
+
+        <section class="book-details-card">
+            <div class="details-text">
+                <h2>The History of Science</h2>
+                <p class="dates">Issue Date: 2024-03-15 &middot; Return Date: 2024-04-15</p>
+                
+                <div class="button-group">
+                  <a href="Admin Dashboard.html"><button class="btn-orange">Go to My Books</button></a>  
+                  <a href="Dashboard.html"><button class="btn-gray">Back to Dashboard</button></a>  
+                </div>
+            </div>
+            <div class="book-image">
+                <img src="pic4.png" alt="The History of Science Book Cover">
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col brand-col">
+            <div class="footer-logo">
+                <img src="logo.png" alt="Books World">
+            </div>
+            <ul class="footer-nav">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Book Detail.html">Books</a></li>
+                <li><a href="About us.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <ul class="legal-nav">
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-heading">Address</h4>
+            <p>45,west street, cornrer</p>
+            <p>3erg floor, chennai-60001</p>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-heading">Email</h4>
+            <p class="email-text">paygen1234@gmail.com</p>
+            <h4 class="footer-heading social-heading">Social</h4>
+            <div class="social-icons">
+    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+</div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2024 Academica Library. All rights reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>

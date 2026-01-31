@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fine Payment - Books World</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+    /* General Reset */
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #fff3e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar nav a {
+    font-size: 20px;
+    margin: 0 12px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.login-btn {
+    font-size: 20px;
+    background: #ff9800;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+}
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Fine Card */
+h1 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.fine-card {
+    background: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+}
+
+.fine-info h3 { margin-bottom: 10px; }
+.fine-info p { color: #666; font-size: 18px; }
+
+.fine-illustration {
+    background-color: #F5E6CC;
+    width: 200px;
+    height: 120px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-icon {
+    border: 2px solid #666;
+    width: 40px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.currency-symbol { font-size: 24px; color: #666; }
+
+/* Payment Methods */
+.payment-section h3 { margin-bottom: 20px; }
+
+.option {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    display: block;
+    margin-bottom: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.option input {
+    margin-right: 15px;
+}
+
+.action-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.pay-btn {
+    background-color: #FBB03B;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.terms {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 30px;
+}
+
+.site-footer {
+    background-color: #FFF9F0; /* Cream background */
+    padding: 60px 0 30px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #5c7596; /* Muted blue/gray text color */
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1.2fr 1.5fr 1.5fr;
+    gap: 40px;
+    padding: 0 40px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    height: 24px;
+    margin-right: 10px;
+}
+
+.footer-col li {
+    margin-bottom: 12px;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #5c7596;
+    font-size: 0.95rem;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-heading {
+    color: #5c7596;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-col p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.social-heading {
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons img {
+    width: 20px;
+    height: 20px;
+    opacity: 0.8;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 10px;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+
+/* Legal Nav alignment to match image */
+.legal-nav {
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo"><img src="logo.png"></div>
+    <nav>
+        <a href="Home.html">Home</a>
+        <a href="Book Detail.html">Books</a>
+        <a href="About us.html">About</a>
+        <a href="Contact.html">Contact</a>
+      <a href="Login.html"><button class="login-btn">Login</button>  </a>
+    </nav>
+</header>
+
+    <main class="container">
+        <h1>Fine Payment</h1>
+
+        <div class="fine-card">
+            <div class="fine-info">
+                <h3>Fine Details</h3>
+                <p>Total Amount Due: $25.00</p>
+            </div>
+            <div class="fine-illustration">
+                <div class="book-icon">
+                    <span class="currency-symbol">$</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="payment-section">
+            <h3>Payment Method</h3>
+            <div class="payment-options">
+                <label class="option">
+                    <input type="radio" name="payment" checked>
+                    <span class="radio-custom"></span>
+                    Credit Card
+                </label>
+                <label class="option">
+                    <input type="radio" name="payment">
+                    <span class="radio-custom"></span>
+                    PayPal
+                </label>
+                <label class="option">
+                    <input type="radio" name="payment">
+                    <span class="radio-custom"></span>
+                    Bank Transfer
+                </label>
+            </div>
+            <div class="action-row">
+              <a href="Card Payment.html"><button class="pay-btn">Pay Now</button></a>  
+            </div>
+            <p class="terms">By clicking 'Pay Now', you agree to our terms and conditions.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col brand-col">
+            <div class="footer-logo">
+                <img src="logo.png" alt="Books World">
+            </div>
+            <ul class="footer-nav">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Book Detail.html">Books</a></li>
+                <li><a href="About us.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <ul class="legal-nav">
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-heading">Address</h4>
+            <p>45,west street, cornrer</p>
+            <p>3erg floor, chennai-60001</p>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-heading">Email</h4>
+            <p class="email-text">paygen1234@gmail.com</p>
+            <h4 class="footer-heading social-heading">Social</h4>
+            <div class="social-icons">
+    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+</div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2024 Academica Library. All rights reserved.</p>
+    </div>
+</footer>
+</body>
+</html>
